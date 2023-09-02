@@ -2,7 +2,7 @@
 
 ## install pkgs
 ```
-sudo apt-get install qt5-default 
+sudo apt-get install g++ qt5-default -y
 wget https://wps-linux-personal.wpscdn.cn/wps/download/ep/Linux2019/11704/wps-office_11.1.0.11704_amd64.deb
 chmod +x wps-office_11.1.0.11704_amd64.deb
 ./wps-office_11.1.0.11704_amd64.deb
