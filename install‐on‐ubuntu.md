@@ -30,3 +30,5 @@ sip-wheel --verbose
 WPS需要弹框接受EULA（许可协议）， 但Server端没有图形界面
 可以在启动用户的配置文件（~/.config/Kingsoft/Office.conf）中添加如下内容：
 common\AcceptedEULA=true
+[参考getWpsApplication() fail](https://github.com/timxx/pywpsrpc/issues/29)
+[docker 中使用 pywpsrpc](https://hacktech.cn/2023/08/02/2023-08-02-docker-%E4%B8%AD%E4%BD%BF%E7%94%A8-pywpsrpc/)
