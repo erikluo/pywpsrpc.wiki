@@ -9,6 +9,7 @@ chmod +x wps-office_11.1.0.11704_amd64.deb
 ```
 
 ## install python pkgs
+ps： 安装完sip 后，sip-*相关的工具安装到了 ~/.local/bin目录下，要把该路径添加到环境变量PATH中，否则后面用直接用绝对路径调用命令行会出错。
 ```
 python3 -m pip install sip
 ```
