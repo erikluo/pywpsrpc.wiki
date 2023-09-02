@@ -26,3 +26,7 @@ sip-wheel
 sip-build --verbose
 sip-wheel --verbose
 ``` 
+## 运行
+WPS需要弹框接受EULA（许可协议）， 但Server端没有图形界面
+可以在启动用户的配置文件（~/.config/Kingsoft/Office.conf）中添加如下内容：
+common\AcceptedEULA=true
