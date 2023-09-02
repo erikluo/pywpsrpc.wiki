@@ -9,14 +9,20 @@ chmod +x wps-office_11.1.0.11704_amd64.deb
 ```
 
 ## install python pkgs
-ps： 安装完sip 后，sip-*相关的工具安装到了 ~/.local/bin目录下，要把该路径添加到环境变量PATH中，否则后面用直接用绝对路径调用命令行会出错。
+ps： 安装完sip 后，sip-*相关的工具安装到了 ~/.local/bin目录下，要把该路径添加到环境变量PATH中，否则后面用直接用绝对路径调用命令行会因为找不到sip-distinfo出错。
 ```
 python3 -m pip install sip
 ```
 
 ## 编译安装
 ps：直接安装运行会报错，因为默认对qt版本的要求为QT5.12， 而后者似乎可用的安装包只有商业版本。
+
 ```
-~/.local/bin/sip-build
-~/.local/bin/sip-wheel
+sip-build
+sip-wheel
+``` 
+可以通过添加--verbose参数，显示具体的编译文件信息。
+```
+sip-build --verbose
+sip-wheel --verbose
 ``` 
