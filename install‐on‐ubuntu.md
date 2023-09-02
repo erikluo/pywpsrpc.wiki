@@ -1,0 +1,21 @@
+以下操作在ubuntu-18上进行，ubuntu-20会报错。
+
+## install pkgs
+```
+sudo apt-get install qt5-default 
+wget https://wps-linux-personal.wpscdn.cn/wps/download/ep/Linux2019/11704/wps-office_11.1.0.11704_amd64.deb
+chmod +x wps-office_11.1.0.11704_amd64.deb
+./wps-office_11.1.0.11704_amd64.deb
+```
+
+## install python pkgs
+```
+python3 -m pip install sip
+```
+
+## 编译安装
+ps：直接安装运行会报错，因为默认对qt版本的要求为QT5.12， 而后者似乎可用的安装包只有商业版本。
+```
+~/.local/bin/sip-build
+~/.local/bin/sip-wheel
+``` 
